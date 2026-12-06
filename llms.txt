@@ -1,0 +1,14 @@
+# can-core
+
+> CAN 2.0 and CAN FD frame codec: identifier parsing, DLC handling, bit-timing calculation. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [can-core](https://docs.rs/can-core): v0.1.1, CAN 2.0 and CAN FD frame codec: identifier parsing, DLC handling, bit-timing calculation
+
+## Docs
+
+- [can-core site](https://can-core.wyattau.com/)
+- [Source](https://github.com/WyattAu/can-core)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
