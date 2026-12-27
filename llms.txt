@@ -1,0 +1,9 @@
+# can-core
+
+> [![Estate integration](https://github.com/WyattAu/estate-integration/actions/workflows/ci.yml/badge.svg)](https://github.com/WyattAu/estate-integration/actions/workflows/ci.yml)
+
+- [CHANGELOG.md](CHANGELOG.md)
+- [REQUIREMENTS.md](REQUIREMENTS.md)
+- [SECURITY.md](SECURITY.md)
+- [arbitration.rs](src/arbitration.rs)
+- [timing.rs](src/timing.rs)

@@ -60,3 +60,12 @@ parser.
 ## License
 
 MIT OR Apache-2.0: see LICENSE-MIT and LICENSE-APACHE.
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Scope and requirements contract | `REQUIREMENTS.md` |
+| Security policy and reporting | `SECURITY.md` |
+| Change history | `CHANGELOG.md` |
+| Frame arbitration and timing rules | `src/timing.rs`, `src/arbitration.rs` |
